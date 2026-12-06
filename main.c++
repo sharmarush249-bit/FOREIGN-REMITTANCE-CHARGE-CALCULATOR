@@ -198,14 +198,13 @@ public:
         }
     }
 
-    // Total Records
     void totalRecords() const
     {
         cout << "\nTotal Transactions: " << count;
     }
 };
 
-// Main Function
+
 int main()
 {
     RemittanceManager obj;
